@@ -1,0 +1,12 @@
+syntax = "proto3";
+package homework;
+
+// Сообщение пользователя в чате.
+message ChatMessage {
+  uint32 id = 1;
+  string sender = 2;
+  string text = 3;
+  uint64 timestamp_ms = 4;
+  repeated string tags = 5;
+  bool delivered = 6;
+}

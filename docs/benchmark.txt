@@ -1,0 +1,10 @@
+Python 3.13.5, protobuf 6.33.6, Linux x86_64
+Iterations: 20000, repeats: 5; median, microseconds per operation
+Protobuf: 94 bytes; JSON: 167 bytes
+Size reduction: 43.71%
+Protobuf encode  0.125 us/op
+JSON encode      2.714 us/op
+Protobuf decode  0.301 us/op
+JSON decode      2.011 us/op
+JSON / Protobuf encode time: 21.71x
+JSON / Protobuf decode time: 6.69x

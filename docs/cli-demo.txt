@@ -1,0 +1,16 @@
+=== Alice ===
+Подключено: Alice. /ping — проверка связи, /quit — выход.
+> > Pong получен: 0.30 мс
+> 
+Bob: Hello from Bob
+
+Alice: Hello from Alice
+
+=== Bob ===
+Подключено: Bob. /ping — проверка связи, /quit — выход.
+> > 
+Bob: Hello from Bob
+
+Alice: Hello from Alice
+Pong получен: 0.77 мс
+> 
